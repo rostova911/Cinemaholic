@@ -277,6 +277,23 @@ width: 100%;
 object-fit: cover
 }
 
+/*______________________________swiper*/
+
+.swiper{
+    max-width: 600px;
+    max-height: 300px;
+    
+    margin: 0 auto;
+}
+.swiper-slide img{
+   width: 100%;
+}
+
+
+
+
+
+
 
 
 /*____________________________БЛОКИ САУНДТРЕКИ______________________________*/
